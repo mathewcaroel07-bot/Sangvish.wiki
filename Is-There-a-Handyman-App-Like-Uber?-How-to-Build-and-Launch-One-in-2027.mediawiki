@@ -17,7 +17,7 @@ This benefits the handymen segment, based on smaller, more frequent and less cos
 
 There is also a place for local specialists in the market. While a national platform cannot be aware of an AC rush in your city every summer, or constant furniture assembly needs of the renters in a specific district. Local and branded platform can
 
-**## The Three Apps Inside Every Handyman Platform**
+** The Three Apps Inside Every Handyman Platform**
 The handyman marketplace is actually three products working in tandem.
 
 First there is the customer application. This is where people will search for services, request work, compare quotes, follow the progress of the provider, communicate with him, pay for the services, and give feedback. The customer application needs to be fast. Otherwise, people will simply not use it.
